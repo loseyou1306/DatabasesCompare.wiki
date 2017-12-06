@@ -1,9 +1,7 @@
-DatabasesCompare项目介绍:
-本项目是java项目,目的是支持开发过程中本地库与测试库及生产环境数据库的数据比对.
-目前支持两个mysql数据库中的数据表结构等功能比对.
+DatabasesCompare项目介绍(暂完成mysql比对):
+    本项目是支持开发过程中本地库与测试库及生产环境数据库的数据比对.
+    涉及的参与数据库比对的数据库包括：mysql、postgres、sqlserver、oracle、db2；
+    涉及的数据库比对内容暂包括：数据库表、表结构、视图结构、数据库索引、数据库数据(暂不支持)、触发器、存储过程、存储函数八方面。
 
-执行类:
-com.database.compare.tools.DatabaseCompare中的main方法;
-特殊说明:
-   项目下的jdbc.properties是用于配饰需要比对的数据库信息.
+
 
